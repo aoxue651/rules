@@ -6,14 +6,24 @@
 
 # Muse, Meta AI and Meta
 DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,ecto1.ai
 DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,meta-agents-apps.workers.dev
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,llama.com
+
+# Muse gateways and Meta OHTTP privacy relays
+DOMAIN,node.hatch.one
+DOMAIN-SUFFIX,customer.prod.willow606.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 
 # Facebook and Messenger
 DOMAIN-SUFFIX,facebook.com
@@ -29,6 +39,7 @@ DOMAIN-SUFFIX,facebookmail.com
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,fbmessenger.com
 DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,fbpigeon.com
 
 # Instagram and Threads
 DOMAIN-SUFFIX,instagram.com
